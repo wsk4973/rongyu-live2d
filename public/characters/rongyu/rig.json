@@ -1,0 +1,444 @@
+{
+  "schema": 2,
+  "modelName": "Rongyu",
+  "version": "1.0.0",
+  "canvasWidth": 864,
+  "canvasHeight": 1152,
+  "headPivot": [
+    453.3,
+    352.3
+  ],
+  "neckPivot": [
+    453.3,
+    377.9
+  ],
+  "eyeLCenter": [
+    501.6,
+    227.4
+  ],
+  "eyeRCenter": [
+    406.4,
+    243.0
+  ],
+  "mouthCenter": [
+    463.2,
+    298.4
+  ],
+  "bust": false,
+  "parts": [
+    {
+      "id": "body_inner",
+      "name": "Body Inner",
+      "nameZh": "颈胸",
+      "group": "body",
+      "zIndex": 0,
+      "pivot": [
+        453.3,
+        366.5
+      ],
+      "meshCols": 10,
+      "meshRows": 10,
+      "src": "./characters/rongyu/parts/body_inner.png",
+      "bounds": {
+        "x": 361,
+        "y": 310,
+        "w": 198,
+        "h": 156
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": null
+    },
+    {
+      "id": "arm_R",
+      "name": "Right Arm",
+      "nameZh": "右臂（观者左）",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        265.9,
+        471.6
+      ],
+      "meshCols": 8,
+      "meshRows": 12,
+      "src": "./characters/rongyu/parts/arm_R.png",
+      "bounds": {
+        "x": 80,
+        "y": 389,
+        "w": 270,
+        "h": 763
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": null
+    },
+    {
+      "id": "arm_L",
+      "name": "Left Arm",
+      "nameZh": "左臂（观者右）",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        603.8,
+        465.9
+      ],
+      "meshCols": 8,
+      "meshRows": 12,
+      "src": "./characters/rongyu/parts/arm_L.png",
+      "bounds": {
+        "x": 514,
+        "y": 387,
+        "w": 176,
+        "h": 519
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": null
+    },
+    {
+      "id": "skirt_pleated",
+      "name": "Pleated Skirt",
+      "nameZh": "百褶裙",
+      "group": "body",
+      "zIndex": 1,
+      "pivot": [
+        432.0,
+        721.5
+      ],
+      "meshCols": 14,
+      "meshRows": 8,
+      "src": "./characters/rongyu/parts/skirt_pleated.png",
+      "bounds": {
+        "x": 208,
+        "y": 699,
+        "w": 431,
+        "h": 453
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": null
+    },
+    {
+      "id": "bodice_chest",
+      "name": "Shirt & Bow",
+      "nameZh": "衬衫与领结",
+      "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        453.3,
+        590.9
+      ],
+      "meshCols": 12,
+      "meshRows": 10,
+      "src": "./characters/rongyu/parts/bodice_chest.png",
+      "bounds": {
+        "x": 282,
+        "y": 330,
+        "w": 300,
+        "h": 419
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": null
+    },
+    {
+      "id": "face_base",
+      "name": "Face Base",
+      "nameZh": "面部",
+      "group": "face",
+      "zIndex": 5,
+      "pivot": [
+        453.3,
+        352.3
+      ],
+      "meshCols": 12,
+      "meshRows": 12,
+      "src": "./characters/rongyu/parts/face_base.png",
+      "bounds": {
+        "x": 299,
+        "y": 31,
+        "w": 308,
+        "h": 311
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": null
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "eye_R Sclera",
+      "nameZh": "眼白",
+      "group": "face",
+      "zIndex": 6,
+      "pivot": [
+        406.4,
+        243.0
+      ],
+      "meshCols": 3,
+      "meshRows": 3,
+      "src": "./characters/rongyu/parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 374,
+        "y": 215,
+        "w": 68,
+        "h": 47
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": null
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "eye_R Iris",
+      "nameZh": "瞳孔",
+      "group": "face",
+      "zIndex": 7,
+      "pivot": [
+        406.4,
+        243.0
+      ],
+      "meshCols": 3,
+      "meshRows": 3,
+      "src": "./characters/rongyu/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 393,
+        "y": 232,
+        "w": 28,
+        "h": 26
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": null
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "eye_R Closed",
+      "nameZh": "闭眼",
+      "group": "face",
+      "zIndex": 8,
+      "pivot": [
+        406.4,
+        243.0
+      ],
+      "meshCols": 3,
+      "meshRows": 3,
+      "src": "./characters/rongyu/parts/eye_R_closed.png",
+      "bounds": {
+        "x": 374,
+        "y": 215,
+        "w": 68,
+        "h": 47
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": null
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "eye_L Sclera",
+      "nameZh": "眼白",
+      "group": "face",
+      "zIndex": 9,
+      "pivot": [
+        501.6,
+        227.4
+      ],
+      "meshCols": 3,
+      "meshRows": 3,
+      "src": "./characters/rongyu/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 473,
+        "y": 205,
+        "w": 61,
+        "h": 48
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": null
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "eye_L Iris",
+      "nameZh": "瞳孔",
+      "group": "face",
+      "zIndex": 10,
+      "pivot": [
+        501.6,
+        227.4
+      ],
+      "meshCols": 3,
+      "meshRows": 3,
+      "src": "./characters/rongyu/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 488,
+        "y": 215,
+        "w": 28,
+        "h": 27
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": null
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "eye_L Closed",
+      "nameZh": "闭眼",
+      "group": "face",
+      "zIndex": 11,
+      "pivot": [
+        501.6,
+        227.4
+      ],
+      "meshCols": 3,
+      "meshRows": 3,
+      "src": "./characters/rongyu/parts/eye_L_closed.png",
+      "bounds": {
+        "x": 473,
+        "y": 205,
+        "w": 61,
+        "h": 48
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": null
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "Mouth Cavity",
+      "nameZh": "口腔",
+      "group": "face",
+      "zIndex": 12,
+      "pivot": [
+        463.2,
+        298.4
+      ],
+      "meshCols": 3,
+      "meshRows": 3,
+      "src": "./characters/rongyu/parts/mouth_cavity.png",
+      "bounds": {
+        "x": 448,
+        "y": 288,
+        "w": 32,
+        "h": 21
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": null
+    },
+    {
+      "id": "mouth_teeth",
+      "name": "Upper Teeth",
+      "nameZh": "上齿",
+      "group": "face",
+      "zIndex": 13,
+      "pivot": [
+        463.2,
+        298.4
+      ],
+      "meshCols": 3,
+      "meshRows": 3,
+      "src": "./characters/rongyu/parts/mouth_teeth.png",
+      "bounds": {
+        "x": 451,
+        "y": 289,
+        "w": 26,
+        "h": 7
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Closed Lip",
+      "nameZh": "闭口",
+      "group": "face",
+      "zIndex": 14,
+      "pivot": [
+        463.2,
+        298.4
+      ],
+      "meshCols": 3,
+      "meshRows": 3,
+      "src": "./characters/rongyu/parts/mouth_closed.png",
+      "bounds": {
+        "x": 438,
+        "y": 283,
+        "w": 49,
+        "h": 25
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": null
+    },
+    {
+      "id": "hair_side_R",
+      "name": "Right Braid (3-Step)",
+      "nameZh": "Right Braid",
+      "group": "hair",
+      "zIndex": 15,
+      "pivot": [
+        363.8,
+        409.1
+      ],
+      "meshCols": 6,
+      "meshRows": 12,
+      "src": "./characters/rongyu/parts/hair_side_R.png",
+      "bounds": {
+        "x": 331,
+        "y": 392,
+        "w": 74,
+        "h": 164
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": null
+    },
+    {
+      "id": "hair_side_L",
+      "name": "Left Braid (3-Step)",
+      "nameZh": "Left Braid",
+      "group": "hair",
+      "zIndex": 16,
+      "pivot": [
+        542.8,
+        409.1
+      ],
+      "meshCols": 6,
+      "meshRows": 12,
+      "src": "./characters/rongyu/parts/hair_side_L.png",
+      "bounds": {
+        "x": 495,
+        "y": 392,
+        "w": 86,
+        "h": 169
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": null
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Bangs & Crown",
+      "nameZh": "前发与头顶",
+      "group": "hair",
+      "zIndex": 17,
+      "pivot": [
+        453.3,
+        130.8
+      ],
+      "meshCols": 16,
+      "meshRows": 12,
+      "src": "./characters/rongyu/parts/hair_bangs.png",
+      "bounds": {
+        "x": 290,
+        "y": 31,
+        "w": 321,
+        "h": 445
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": null
+    }
+  ]
+}

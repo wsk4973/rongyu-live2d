@@ -1,0 +1,57 @@
+﻿{
+  "schema": 1,
+  "id": "rongyu",
+  "order": -1,
+  "accent": "#C04A55",
+  "assetBase": "./characters/rongyu",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": ["parts/face_base.png"],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.075,
+      "offsetY": 5
+    }
+  },
+  "license": "All Rights Reserved",
+  "i18n": {
+    "zh-CN": {
+      "name": "绒羽",
+      "studioTitle": "绒羽 Studio",
+      "tagline": "银发红梢 · 圆框眼镜 · 双麻花辫",
+      "featureHint": "圆框眼镜后的红瞳会跟着你转",
+      "keywords": "绒羽 皮套 银发 红发梢 双马尾 麻花辫 圆框眼镜 校服 长袜 自定义角色 avatar"
+    },
+    "zh-TW": {
+      "name": "絨羽",
+      "studioTitle": "絨羽 Studio",
+      "tagline": "銀髮紅梢 · 圓框眼鏡 · 雙麻花辮",
+      "featureHint": "圓框眼鏡後的紅瞳會跟著你轉",
+      "keywords": "絨羽 皮套 銀髮 紅髮梢 雙馬尾 麻花辮 圓框眼鏡 制服 自訂角色"
+    },
+    "en": {
+      "name": "Rongyu",
+      "studioTitle": "Rongyu Studio",
+      "tagline": "Silver hair, red tips — round glasses & twin braids",
+      "featureHint": "Her crimson eyes behind the round glasses follow you",
+      "keywords": "rongyu avatar silver hair red tips braids round glasses school uniform custom character"
+    },
+    "ja": {
+      "name": "絨羽",
+      "studioTitle": "絨羽 Studio",
+      "tagline": "銀髪に赤い毛先 · 丸眼鏡 · 三つ編みツインテール",
+      "featureHint": "丸眼鏡の奥の紅い瞳があなたを追いかける",
+      "keywords": "絨羽 アバター 銀髪 三つ編み 丸眼鏡 制服 カスタムキャラ"
+    },
+    "ko": {
+      "name": "융우",
+      "studioTitle": "융우 Studio",
+      "tagline": "은발에 붉은 끝 · 둥근 안경 · 양갈래 땋은머리",
+      "featureHint": "둥근 안경 너머 붉은 눈동자가 당신을 따라갑니다",
+      "keywords": "융우 아바타 은발 양갈래 땋은머리 둥근 안경 교복 커스텀 캐릭터"
+    }
+  }
+}
+
